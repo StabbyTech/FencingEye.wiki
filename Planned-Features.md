@@ -4,6 +4,8 @@
 
 * P yellow/red cards.
 
+* Video Replay's remaining.
+
 * Teams Functionality
 
 * Adding 4 stored names to easily switch who’s up/Teams mode where points scored in period are counted separate to the fencer who’s on the strip. (only other visual thing it’s missing compared to the program used at the Olympics)
