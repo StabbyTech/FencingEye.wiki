@@ -1,6 +1,6 @@
 Completed Tutorial List
 
-* Connecting to the FA-07 Wired.
+* [Connecting to the FA-07 Wired.](https://github.com/StabbyTech/FencingEye/wiki/Connecting-to-the-FA-07-Wired.)
 
 To Do
 
