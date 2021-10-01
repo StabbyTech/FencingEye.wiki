@@ -4,5 +4,5 @@ If you would like to donate to the project you can do so [here.](https://www.buy
 
 Donations add more features to the application and allow me to buy hardware to make it better.
 
-* Tutorials
+* [Tutorials](https://github.com/StabbyTech/FencingEye/wiki/Tutorials)
 * [Planned Features](https://github.com/StabbyTech/FencingEye/wiki/Planned-Features)
